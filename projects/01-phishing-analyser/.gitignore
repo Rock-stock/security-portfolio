@@ -1,0 +1,13 @@
+# Real phishing samples stay on your laptop only, never in the public repo
+samples/real/
+
+# API keys
+.env
+
+# Generated reports (may contain IOCs)
+reports/
+
+# Python
+__pycache__/
+*.pyc
+.venv/

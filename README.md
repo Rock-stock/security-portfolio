@@ -12,16 +12,19 @@ Every item here is something I built, ran or investigated myself in a lab, with 
 | [`detections/`](detections/) | Detection rules (KQL, SPL, Wazuh) mapped to MITRE ATT&CK, each tested against a simulated attack |
 | [`lab/`](lab/) | My home SOC lab: architecture, setup notes and detection coverage results |
 | [`appsec/`](appsec/) | Application security case study of my Master's project (secure student marketplace with MFA and an admin dashboard) |
+| [`projects/`](projects/) | Hands-on security projects, starting with a Python phishing email analyser |
 
 ## Progress
 
-- [ ] SOC fundamentals and incident response: 2 investigation write-ups
-- [ ] Microsoft Sentinel + KQL: 4 detections and 1 investigation
-- [ ] Home lab: Wazuh + Sysmon + Atomic Red Team coverage report
-- [ ] Splunk: Boss of the SOC investigation write-up
-- [ ] Vulnerability management: scan and remediation report
-- [ ] AppSec: threat model, CI security scanning and logging for the marketplace project
+**Projects**
+- [ ] [Phishing email analyser](projects/01-phishing-analyser/): Python triage tool, tested on real phishing samples
+- [ ] Home SOC lab: Wazuh, Sysmon and Atomic Red Team, plus vulnerability scanning
+- [ ] Cloud honeypot with Microsoft Sentinel: real attack data and KQL detections
+- [ ] Secure the marketplace project: CI security scanning, MFA alerting and an Essential Eight assessment
+
+**Learning**
+- [ ] TryHackMe SOC Level 1 pathway (in progress)
 
 ## Contact
 
-[LinkedIn](#) · add your profile link here
+[LinkedIn](https://www.linkedin.com/in/gokul-krishna-856406184)
